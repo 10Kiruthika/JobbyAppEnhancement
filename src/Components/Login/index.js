@@ -9,8 +9,6 @@ class Login extends Component {
     inputPassword: '',
     isErrorOccurred: false,
     errorName: '',
-    isNameMissed: false,
-    isPasswordMissed: false,
   }
 
   changeInputName = event => {
